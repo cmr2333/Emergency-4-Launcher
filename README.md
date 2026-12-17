@@ -1,6 +1,9 @@
+
 # Emergency 4 Launcher
 
 A small launcher for **Emergency 4**, **Emergency 4 Deluxe** and **911: First Responders**. Pick a mod from a list and start the game or the editor with that mod loaded, without making shortcuts by hand.
+
+<img width="711" height="566" alt="Screenshot 2026-12-15 002657" src="https://github.com/user-attachments/assets/2758f710-8e46-458e-93d9-ea9a972a199b" />
 
 ## Contents
 
@@ -9,7 +12,6 @@ A small launcher for **Emergency 4**, **Emergency 4 Deluxe** and **911: First Re
 - [The window](#the-window)
 - [What it remembers](#what-it-remembers)
 - [Which folders count as mods](#which-folders-count-as-mods)
-- [How the game is started](#how-the-game-is-started)
 - [Troubleshooting](#troubleshooting)
 
 ## Requirements
@@ -56,7 +58,7 @@ Lists every mod in the selected install's `Mods` folder. Only one mod can be sel
 
 - The name shown comes from the mod's `e4mod.info` file. If it has no name, the folder name is used.
 - A gold ★ marks a favorite mod.
-- **(No Mods)** at the top starts the plain game or editor with no mod loaded. It's hidden while searching or when **List favorites only** is on.
+- **(No Mods)** at the top starts the base game or editor with no mod loaded. It's hidden while searching or when **List favorites only** is on.
 - The **refresh icon** next to *Mods* (or **F5**) re-reads the `Mods` folder, for example after installing or deleting a mod.
 - **Double-click** a mod, or press **Enter**, to start the game with it.
 
@@ -78,8 +80,6 @@ The switches above the buttons:
 
 - Safe mode and VSync can't both be on. Turning one on turns the other off.
 - Both only affect **Start Game**, not the editor.
-- While one of them is on, a coloured bar at the bottom of the window reminds you: **orange** for safe mode, **light blue** for VSync.
-- Hover over a switch for a short description.
 
 ### Buttons
 
@@ -121,22 +121,6 @@ If a mod you expect is missing:
 - Check that it's in the `Mods` folder of the install selected in the dropdown, or turn on **List mods from all installs**.
 - Check that its folder contains `e4mod.info`.
 - Click the refresh icon or press **F5**.
-
-## How the game is started
-
-The launcher runs the game's executable from its own folder with these command lines. The mod name is the mod's **folder name**.
-
-| Action | Command line |
-|---|---|
-| Start Game | `Em4.exe -game -mod "<mod folder>"` |
-| Start Game (Safe mode) | `Em4.exe -safe -mod "<mod folder>"` |
-| Start Game (VSync) | `Em4.exe -video -mod "<mod folder>"` |
-| Start Editor | `Em4.exe -editor -mod "<mod folder>"` |
-| (No Mods) | The same, without the `-mod` part |
-
-You can use the same command lines in your own shortcuts.
-
-> **Note:** EM4 only reads `-mod` when it comes second, right after `-game`, `-safe`, `-video` or `-editor`. `Em4.exe -mod "<name>"` on its own does **not** load the mod.
 
 ## Troubleshooting
 
